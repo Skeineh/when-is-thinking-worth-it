@@ -1,0 +1,28 @@
+# Downloaded datasets, models, and llama.cpp binaries
+/data/*
+!/data/manifest.json
+/models/
+/tools/
+/downloads/
+
+# Model outputs and local diagnostics
+/runs/
+/logs/
+
+# Python and local credentials
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+
+# Drafts, course materials, and local build dependencies
+/report/
+/docs/final_paper_guidelines/
+/docs/papers/MAIN PAPER - Ma 2025*.pdf
+/docs/papers/Muennighoff 2025*.pdf
+/docs/papers/Yang 2025*.pdf
+node_modules/
